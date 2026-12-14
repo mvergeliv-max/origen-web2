@@ -1,0 +1,19 @@
+{
+  "name": "origen-web",
+  "type": "module",
+  "version": "0.2.0",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "deploy": "astro build && wrangler deploy"
+  },
+  "dependencies": {
+    "@fontsource/jost": "latest",
+    "astro": "latest"
+  },
+  "devDependencies": {
+    "wrangler": "latest"
+  }
+}

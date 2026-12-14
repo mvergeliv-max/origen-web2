@@ -1,0 +1,73 @@
+# Configuración del editor visual Pages CMS (pagescms.org).
+# Permite cambiar precios y el equipo (con fotos) sin tocar código.
+media:
+  input: public/uploads
+  output: /uploads
+
+content:
+  - name: precios
+    label: Precios
+    type: file
+    path: src/data/precios.json
+    format: json
+    fields:
+      - name: categorias
+        label: Categorías
+        type: object
+        list: true
+        fields:
+          - name: nombre
+            label: Nombre de la categoría
+            type: object
+            fields:
+              - { name: ca, label: Català, type: string }
+              - { name: es, label: Español, type: string }
+              - { name: en, label: English, type: string }
+          - name: servicios
+            label: Servicios
+            type: object
+            list: true
+            fields:
+              - name: nombre
+                label: Servicio
+                type: object
+                fields:
+                  - { name: ca, label: Català, type: string }
+                  - { name: es, label: Español, type: string }
+                  - { name: en, label: English, type: string }
+              - { name: precio, label: "Precio (igual en los 3 idiomas, por ejemplo 45 €)", type: string }
+              - name: nota
+                label: Nota (opcional)
+                type: object
+                fields:
+                  - { name: ca, label: Català, type: string }
+                  - { name: es, label: Español, type: string }
+                  - { name: en, label: English, type: string }
+
+  - name: equipo
+    label: Equipo
+    type: file
+    path: src/data/equipo.json
+    format: json
+    fields:
+      - name: personas
+        label: Personas del equipo
+        type: object
+        list: true
+        fields:
+          - { name: nombre, label: Nombre, type: string }
+          - { name: foto, label: Fotografía, type: image }
+          - name: cargo
+            label: Cargo o especialidad
+            type: object
+            fields:
+              - { name: ca, label: Català, type: string }
+              - { name: es, label: Español, type: string }
+              - { name: en, label: English, type: string }
+          - name: descripcion
+            label: Descripción breve
+            type: object
+            fields:
+              - { name: ca, label: Català, type: text }
+              - { name: es, label: Español, type: text }
+              - { name: en, label: English, type: text }
