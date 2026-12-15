@@ -1,4 +1,3 @@
-
 ---
 import Base from '../layouts/Base.astro';
 import Inicio from '../components/Inicio.astro';
@@ -6,7 +5,7 @@ import Tarifas from '../components/Tarifas.astro';
 import Equipo from '../components/Equipo.astro';
 import Tecnologia from '../components/Tecnologia.astro';
 import { locales, slugs } from '../i18n/ui';
- 
+
 export function getStaticPaths() {
   const rutas = [];
   for (const lang of locales) {
@@ -17,7 +16,7 @@ export function getStaticPaths() {
   }
   return rutas;
 }
- 
+
 const { lang, page } = Astro.props;
 ---
 <Base lang={lang} page={page}>
@@ -26,4 +25,3 @@ const { lang, page } = Astro.props;
   {page === 'equipo' && <Equipo lang={lang} />}
   {page === 'tecnologia' && <Tecnologia lang={lang} />}
 </Base>
- 
