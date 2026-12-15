@@ -1,8 +1,7 @@
 {
   "personas": [
     {
-      "nombre": "[NOM]",
-      "foto": "",
+      "nombre": "Marc Vergeli ",
       "cargo": {
         "ca": "[Especialitat]",
         "es": "[Especialidad]",
@@ -15,8 +14,8 @@
       }
     },
     {
-      "nombre": "[NOM]",
-      "foto": "",
+      "nombre": "Sergi Bibiloni",
+      "foto": "/uploads/sergi-289.JPG",
       "cargo": {
         "ca": "[Especialitat]",
         "es": "[Especialidad]",
