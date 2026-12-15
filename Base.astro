@@ -1,51 +1,28 @@
----
-import '@fontsource/jost/300.css';
-import '@fontsource/jost/400.css';
-import '@fontsource/jost/500.css';
-import '../styles/global.css';
-import { locales, url, t } from '../i18n/ui';
 
-const { lang, page } = Astro.props;
-const tx = t[lang];
-const etiquetas = { ca: 'CA', es: 'ES', en: 'EN' };
 ---
-<!doctype html>
-<html lang={lang}>
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{tx.titulos[page]}</title>
-    <meta name="description" content={tx.descripcion} />
-    {locales.map((l) => (
-      <link rel="alternate" hreflang={l} href={new URL(url(l, page), Astro.site)} />
-    ))}
-  </head>
-  <body>
-    <header>
-      <div class="wrap">
-        <a class="marca" href={url(lang, 'home')}>ORIGEN</a>
-        <nav aria-label="Menú">
-          <a href={url(lang, 'home') + '#servicios'}>{tx.nav.servicios}</a>
-          <a href={url(lang, 'tarifas')}>{tx.nav.tarifas}</a>
-          <a href={url(lang, 'equipo')}>{tx.nav.equipo}</a>
-          <a href={url(lang, 'home') + '#visita'}>{tx.nav.visita}</a>
-          <a href={url(lang, 'home') + '#contacto'}>{tx.nav.contacto}</a>
-        </nav>
-        <div class="idiomas" role="group" aria-label={tx.idiomas}>
-          {locales.map((l) => (
-            <a href={url(l, page)} hreflang={l} lang={l} aria-current={l === lang ? 'true' : undefined}>{etiquetas[l]}</a>
-          ))}
-        </div>
-      </div>
-    </header>
-    <main>
-      <slot />
-    </main>
-    <footer>
-      <div class="wrap">
-        <span>© Origen Fisio</span>
-        <span>{tx.legal}</span>
-      </div>
-    </footer>
-  </body>
-</html>
+import Base from '../layouts/Base.astro';
+import Inicio from '../components/Inicio.astro';
+import Tarifas from '../components/Tarifas.astro';
+import Equipo from '../components/Equipo.astro';
+import Tecnologia from '../components/Tecnologia.astro';
+import { locales, slugs } from '../i18n/ui';
+ 
+export function getStaticPaths() {
+  const rutas = [];
+  for (const lang of locales) {
+    for (const page of Object.keys(slugs)) {
+      const s = slugs[page][lang];
+      rutas.push({ params: { path: s || undefined }, props: { lang, page } });
+    }
+  }
+  return rutas;
+}
+ 
+const { lang, page } = Astro.props;
+---
+<Base lang={lang} page={page}>
+  {page === 'home' && <Inicio lang={lang} />}
+  {page === 'tarifas' && <Tarifas lang={lang} />}
+  {page === 'equipo' && <Equipo lang={lang} />}
+  {page === 'tecnologia' && <Tecnologia lang={lang} />}
+</Base>
