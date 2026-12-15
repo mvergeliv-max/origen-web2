@@ -1,0 +1,119 @@
+export type Lang = 'ca' | 'es' | 'en';
+export type Page = 'home' | 'tarifas' | 'equipo';
+
+export const locales: Lang[] = ['ca', 'es', 'en'];
+export const defaultLang: Lang = 'ca';
+
+// Dirección de cada página en cada idioma. El catalán va sin prefijo.
+export const slugs: Record<Page, Record<Lang, string>> = {
+  home: { ca: '', es: 'es', en: 'en' },
+  tarifas: { ca: 'tarifes', es: 'es/tarifas', en: 'en/pricing' },
+  equipo: { ca: 'equip', es: 'es/equipo', en: 'en/team' },
+};
+
+export function url(lang: Lang, page: Page): string {
+  const s = slugs[page][lang];
+  return s ? `/${s}/` : '/';
+}
+
+export const t = {
+  ca: {
+    nav: { servicios: 'Serveis', tarifas: 'Tarifes', equipo: 'Equip', visita: 'Primera visita', contacto: 'Contacte' },
+    titulos: { home: 'Origen Fisio', tarifas: 'Tarifes | Origen Fisio', equipo: 'Equip | Origen Fisio' },
+    descripcion: 'Clínica de fisioteràpia, podologia i nutrició esportiva.',
+    heroTitulo: "Tractem l'origen del teu dolor, no només el símptoma.",
+    heroTexto: "Fisioteràpia personalitzada perquè tornis a moure't sense dolor. Comença amb una valoració completa.",
+    pedirCita: 'Demanar cita',
+    whatsapp: 'Escriu-nos per WhatsApp',
+    serviciosTitulo: 'Serveis',
+    servicios: [
+      { nombre: 'Fisioteràpia', texto: 'Teràpia manual, ecografia, tecarteràpia, ones de xoc i magnetoteràpia inductiva, combinades segons el que necessiti la teva lesió.' },
+      { nombre: 'Podologia', texto: 'Estudis biomecànics de la petjada, plantilles personalitzades i quiropòdies.' },
+      { nombre: 'Nutrició esportiva i pèrdua de pes', texto: 'Assessorament nutricional per millorar el teu rendiment esportiu o perdre pes.' },
+    ],
+    verTarifas: 'Consulta les tarifes',
+    visitaTitulo: 'Com és la teva primera visita',
+    pasos: [
+      { nombre: 'Valoració', texto: "Escoltem la teva història i explorem el teu moviment per trobar l'origen del problema." },
+      { nombre: 'Pla a mida', texto: "T'expliquem el diagnòstic i dissenyem un tractament adaptat al teu dia a dia." },
+      { nombre: 'Seguiment', texto: "Revisem la teva evolució i ajustem el pla fins que assoleixis el teu objectiu." },
+    ],
+    opinion: "[Aquí hi anirà l'opinió real d'un pacient.]",
+    opinionNombre: '[Nom del pacient]',
+    contactoTitulo: 'Demana cita',
+    telefono: 'Telèfon i WhatsApp',
+    direccion: 'Adreça',
+    horario: 'Horari',
+    tarifasTitulo: 'Tarifes',
+    equipoTitulo: 'Equip',
+    fotoPendiente: 'Foto',
+    legal: 'Avís legal, privacitat i cookies (pendent d’afegir)',
+    idiomas: 'Idioma',
+  },
+  es: {
+    nav: { servicios: 'Servicios', tarifas: 'Tarifas', equipo: 'Equipo', visita: 'Primera visita', contacto: 'Contacto' },
+    titulos: { home: 'Origen Fisio', tarifas: 'Tarifas | Origen Fisio', equipo: 'Equipo | Origen Fisio' },
+    descripcion: 'Clínica de fisioterapia, podología y nutrición deportiva.',
+    heroTitulo: 'Tratamos el origen de tu dolor, no solo el síntoma.',
+    heroTexto: 'Fisioterapia personalizada para que vuelvas a moverte sin dolor. Empieza con una valoración completa.',
+    pedirCita: 'Pedir cita',
+    whatsapp: 'Escríbenos por WhatsApp',
+    serviciosTitulo: 'Servicios',
+    servicios: [
+      { nombre: 'Fisioterapia', texto: 'Terapia manual, ecografía, tecarterapia, ondas de choque y magnetoterapia inductiva, combinadas según lo que necesite tu lesión.' },
+      { nombre: 'Podología', texto: 'Estudios biomecánicos de la pisada, plantillas personalizadas y quiropodias.' },
+      { nombre: 'Nutrición deportiva y pérdida de peso', texto: 'Asesoramiento nutricional para mejorar tu rendimiento deportivo o perder peso.' },
+    ],
+    verTarifas: 'Consulta las tarifas',
+    visitaTitulo: 'Cómo es tu primera visita',
+    pasos: [
+      { nombre: 'Valoración', texto: 'Escuchamos tu historia y exploramos tu movimiento para encontrar el origen del problema.' },
+      { nombre: 'Plan a tu medida', texto: 'Te explicamos el diagnóstico y diseñamos un tratamiento adaptado a tu día a día.' },
+      { nombre: 'Seguimiento', texto: 'Revisamos tu evolución y ajustamos el plan hasta que alcances tu objetivo.' },
+    ],
+    opinion: '[Aquí irá la opinión real de un paciente.]',
+    opinionNombre: '[Nombre del paciente]',
+    contactoTitulo: 'Pide tu cita',
+    telefono: 'Teléfono y WhatsApp',
+    direccion: 'Dirección',
+    horario: 'Horario',
+    tarifasTitulo: 'Tarifas',
+    equipoTitulo: 'Equipo',
+    fotoPendiente: 'Foto',
+    legal: 'Aviso legal, privacidad y cookies (pendiente de añadir)',
+    idiomas: 'Idioma',
+  },
+  en: {
+    nav: { servicios: 'Services', tarifas: 'Pricing', equipo: 'Team', visita: 'First visit', contacto: 'Contact' },
+    titulos: { home: 'Origen Fisio', tarifas: 'Pricing | Origen Fisio', equipo: 'Team | Origen Fisio' },
+    descripcion: 'Physiotherapy, podiatry and sports nutrition clinic.',
+    heroTitulo: 'We treat the origin of your pain, not just the symptom.',
+    heroTexto: 'Personalised physiotherapy to get you moving without pain again. Start with a full assessment.',
+    pedirCita: 'Book an appointment',
+    whatsapp: 'Message us on WhatsApp',
+    serviciosTitulo: 'Services',
+    servicios: [
+      { nombre: 'Physiotherapy', texto: 'Manual therapy, ultrasound, tecar therapy, shockwave therapy and inductive magnetotherapy, combined according to what your injury needs.' },
+      { nombre: 'Podiatry', texto: 'Biomechanical gait studies, custom insoles and chiropody.' },
+      { nombre: 'Sports nutrition and weight loss', texto: 'Nutrition advice to improve your sports performance or lose weight.' },
+    ],
+    verTarifas: 'See our pricing',
+    visitaTitulo: 'What your first visit is like',
+    pasos: [
+      { nombre: 'Assessment', texto: 'We listen to your story and examine how you move to find the origin of the problem.' },
+      { nombre: 'A plan made for you', texto: 'We explain the diagnosis and design a treatment that fits your daily life.' },
+      { nombre: 'Follow-up', texto: 'We review your progress and adjust the plan until you reach your goal.' },
+    ],
+    opinion: '[A real patient review will go here.]',
+    opinionNombre: '[Patient name]',
+    contactoTitulo: 'Book your appointment',
+    telefono: 'Phone and WhatsApp',
+    direccion: 'Address',
+    horario: 'Opening hours',
+    tarifasTitulo: 'Pricing',
+    equipoTitulo: 'Team',
+    fotoPendiente: 'Photo',
+    legal: 'Legal notice, privacy and cookies (to be added)',
+    idiomas: 'Language',
+  },
+};

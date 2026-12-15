@@ -1,0 +1,32 @@
+{
+  "personas": [
+    {
+      "nombre": "[NOM]",
+      "foto": "",
+      "cargo": {
+        "ca": "[Especialitat]",
+        "es": "[Especialidad]",
+        "en": "[Specialty]"
+      },
+      "descripcion": {
+        "ca": "[Descripció breu.]",
+        "es": "[Descripción breve.]",
+        "en": "[Short description.]"
+      }
+    },
+    {
+      "nombre": "[NOM]",
+      "foto": "",
+      "cargo": {
+        "ca": "[Especialitat]",
+        "es": "[Especialidad]",
+        "en": "[Specialty]"
+      },
+      "descripcion": {
+        "ca": "[Descripció breu.]",
+        "es": "[Descripción breve.]",
+        "en": "[Short description.]"
+      }
+    }
+  ]
+}
