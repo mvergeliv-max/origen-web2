@@ -1,5 +1,5 @@
 export type Lang = 'ca' | 'es' | 'en';
-export type Page = 'home' | 'tarifas' | 'equipo';
+export type Page = 'home' | 'tarifas' | 'equipo' | 'tecnologia';
 
 export const locales: Lang[] = ['ca', 'es', 'en'];
 export const defaultLang: Lang = 'ca';
@@ -9,6 +9,7 @@ export const slugs: Record<Page, Record<Lang, string>> = {
   home: { ca: '', es: 'es', en: 'en' },
   tarifas: { ca: 'tarifes', es: 'es/tarifas', en: 'en/pricing' },
   equipo: { ca: 'equip', es: 'es/equipo', en: 'en/team' },
+  tecnologia: { ca: 'tecnologia', es: 'es/tecnologia', en: 'en/technology' },
 };
 
 export function url(lang: Lang, page: Page): string {
@@ -18,8 +19,8 @@ export function url(lang: Lang, page: Page): string {
 
 export const t = {
   ca: {
-    nav: { servicios: 'Serveis', tarifas: 'Tarifes', equipo: 'Equip', visita: 'Primera visita', contacto: 'Contacte' },
-    titulos: { home: 'Origen Fisio', tarifas: 'Tarifes | Origen Fisio', equipo: 'Equip | Origen Fisio' },
+    nav: { servicios: 'Serveis', tarifas: 'Tarifes', equipo: 'Equip', tecnologia: 'Tecnologia', visita: 'Primera visita', contacto: 'Contacte' },
+    titulos: { home: 'Origen Fisio', tarifas: 'Tarifes | Origen Fisio', equipo: 'Equip | Origen Fisio', tecnologia: 'Tecnologia | Origen Fisio' },
     descripcion: 'Clínica de fisioteràpia, podologia i nutrició esportiva.',
     heroTitulo: "Tractem l'origen del teu dolor, no només el símptoma.",
     heroTexto: "Fisioteràpia personalitzada perquè tornis a moure't sense dolor. Comença amb una valoració completa.",
@@ -46,13 +47,20 @@ export const t = {
     horario: 'Horari',
     tarifasTitulo: 'Tarifes',
     equipoTitulo: 'Equip',
+    tecnologiaTitulo: 'Tecnologia',
+    tecnologias: [
+      { nombre: 'Ecografia', texto: '[Descriu aquí com la utilitzeu a la clínica.]' },
+      { nombre: 'Tecarteràpia', texto: '[Descriu aquí com la utilitzeu a la clínica.]' },
+      { nombre: 'Ones de xoc', texto: '[Descriu aquí com les utilitzeu a la clínica.]' },
+      { nombre: 'Magnetoteràpia inductiva', texto: '[Descriu aquí com la utilitzeu a la clínica.]' },
+    ],
     fotoPendiente: 'Foto',
     legal: 'Avís legal, privacitat i cookies (pendent d’afegir)',
     idiomas: 'Idioma',
   },
   es: {
-    nav: { servicios: 'Servicios', tarifas: 'Tarifas', equipo: 'Equipo', visita: 'Primera visita', contacto: 'Contacto' },
-    titulos: { home: 'Origen Fisio', tarifas: 'Tarifas | Origen Fisio', equipo: 'Equipo | Origen Fisio' },
+    nav: { servicios: 'Servicios', tarifas: 'Tarifas', equipo: 'Equipo', tecnologia: 'Tecnología', visita: 'Primera visita', contacto: 'Contacto' },
+    titulos: { home: 'Origen Fisio', tarifas: 'Tarifas | Origen Fisio', equipo: 'Equipo | Origen Fisio', tecnologia: 'Tecnología | Origen Fisio' },
     descripcion: 'Clínica de fisioterapia, podología y nutrición deportiva.',
     heroTitulo: 'Tratamos el origen de tu dolor, no solo el síntoma.',
     heroTexto: 'Fisioterapia personalizada para que vuelvas a moverte sin dolor. Empieza con una valoración completa.',
@@ -79,13 +87,20 @@ export const t = {
     horario: 'Horario',
     tarifasTitulo: 'Tarifas',
     equipoTitulo: 'Equipo',
+    tecnologiaTitulo: 'Tecnología',
+    tecnologias: [
+      { nombre: 'Ecografía', texto: '[Describe aquí cómo la usáis en la clínica.]' },
+      { nombre: 'Tecarterapia', texto: '[Describe aquí cómo la usáis en la clínica.]' },
+      { nombre: 'Ondas de choque', texto: '[Describe aquí cómo las usáis en la clínica.]' },
+      { nombre: 'Magnetoterapia inductiva', texto: '[Describe aquí cómo la usáis en la clínica.]' },
+    ],
     fotoPendiente: 'Foto',
     legal: 'Aviso legal, privacidad y cookies (pendiente de añadir)',
     idiomas: 'Idioma',
   },
   en: {
-    nav: { servicios: 'Services', tarifas: 'Pricing', equipo: 'Team', visita: 'First visit', contacto: 'Contact' },
-    titulos: { home: 'Origen Fisio', tarifas: 'Pricing | Origen Fisio', equipo: 'Team | Origen Fisio' },
+    nav: { servicios: 'Services', tarifas: 'Pricing', equipo: 'Team', tecnologia: 'Technology', visita: 'First visit', contacto: 'Contact' },
+    titulos: { home: 'Origen Fisio', tarifas: 'Pricing | Origen Fisio', equipo: 'Team | Origen Fisio', tecnologia: 'Technology | Origen Fisio' },
     descripcion: 'Physiotherapy, podiatry and sports nutrition clinic.',
     heroTitulo: 'We treat the origin of your pain, not just the symptom.',
     heroTexto: 'Personalised physiotherapy to get you moving without pain again. Start with a full assessment.',
@@ -112,6 +127,13 @@ export const t = {
     horario: 'Opening hours',
     tarifasTitulo: 'Pricing',
     equipoTitulo: 'Team',
+    tecnologiaTitulo: 'Technology',
+    tecnologias: [
+      { nombre: 'Ultrasound', texto: '[Describe here how you use it at the clinic.]' },
+      { nombre: 'Tecar therapy', texto: '[Describe here how you use it at the clinic.]' },
+      { nombre: 'Shockwave therapy', texto: '[Describe here how you use it at the clinic.]' },
+      { nombre: 'Inductive magnetotherapy', texto: '[Describe here how you use it at the clinic.]' },
+    ],
     fotoPendiente: 'Photo',
     legal: 'Legal notice, privacy and cookies (to be added)',
     idiomas: 'Language',
