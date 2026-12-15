@@ -15,10 +15,11 @@
     },
     {
       "nombre": "Sergi Bibiloni",
+      "foto": "/uploads/sergi.jpg",
       "cargo": {
-        "ca": "[Especialitat]",
-        "es": "[Especialidad]",
-        "en": "[Specialty]"
+        "ca": "Fisioterapeuta ",
+        "es": "Fisioterapeuta ",
+        "en": "Physiotherapy"
       },
       "descripcion": {
         "ca": "[Descripció breu.]",
