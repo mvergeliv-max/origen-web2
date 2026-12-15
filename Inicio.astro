@@ -1,0 +1,58 @@
+---
+import { t, url } from '../i18n/ui';
+const { lang } = Astro.props;
+const tx = t[lang];
+---
+<div class="wrap hero">
+  <h1>{tx.heroTitulo}</h1>
+  <p>{tx.heroTexto}</p>
+  <div class="botones">
+    <a class="boton lleno" href="#contacto">{tx.pedirCita}</a>
+    <a class="boton" href="https://wa.me/34000000000">{tx.whatsapp}</a>
+  </div>
+</div>
+
+<section id="servicios" class="claro">
+  <div class="wrap">
+    <h2>{tx.serviciosTitulo}</h2>
+    {tx.servicios.map((s) => (
+      <div class="servicio">
+        <h3>{s.nombre}</h3>
+        <p class="tenue">{s.texto}</p>
+      </div>
+    ))}
+    <p class="enlace"><a href={url(lang, 'tarifas')}>{tx.verTarifas}</a></p>
+  </div>
+</section>
+
+<section id="visita">
+  <div class="wrap">
+    <h2>{tx.visitaTitulo}</h2>
+    <ol class="pasos">
+      {tx.pasos.map((p) => (
+        <li>
+          <h3>{p.nombre}</h3>
+          <p>{p.texto}</p>
+        </li>
+      ))}
+    </ol>
+  </div>
+</section>
+
+<section class="claro">
+  <div class="wrap opinion">
+    <p>{tx.opinion}</p>
+    <p class="tenue">{tx.opinionNombre}</p>
+  </div>
+</section>
+
+<section id="contacto">
+  <div class="wrap">
+    <h2>{tx.contactoTitulo}</h2>
+    <div class="datos">
+      <div><strong>{tx.telefono}</strong>[TU TELÉFONO]</div>
+      <div><strong>{tx.direccion}</strong>[TU DIRECCIÓN]</div>
+      <div><strong>{tx.horario}</strong>[TU HORARIO]</div>
+    </div>
+  </div>
+</section>
