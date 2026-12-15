@@ -1,0 +1,27 @@
+---
+import Base from '../layouts/Base.astro';
+import Inicio from '../components/Inicio.astro';
+import Tarifas from '../components/Tarifas.astro';
+import Equipo from '../components/Equipo.astro';
+import Tecnologia from '../components/Tecnologia.astro';
+import { locales, slugs } from '../i18n/ui';
+
+export function getStaticPaths() {
+  const rutas = [];
+  for (const lang of locales) {
+    for (const page of Object.keys(slugs)) {
+      const s = slugs[page][lang];
+      rutas.push({ params: { path: s || undefined }, props: { lang, page } });
+    }
+  }
+  return rutas;
+}
+
+const { lang, page } = Astro.props;
+---
+<Base lang={lang} page={page}>
+  {page === 'home' && <Inicio lang={lang} />}
+  {page === 'tarifas' && <Tarifas lang={lang} />}
+  {page === 'equipo' && <Equipo lang={lang} />}
+  {page === 'tecnologia' && <Tecnologia lang={lang} />}
+</Base>
