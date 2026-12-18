@@ -1,18 +1,16 @@
-
 ---
 import { t } from '../i18n/ui';
 const { lang } = Astro.props;
 const tx = t[lang];
 ---
-<div class="claro">
-  <div class="wrap pagina">
-    <h1>{tx.tecnologiaTitulo}</h1>
+<div class="wrap pagina">
+  <h1>{tx.tecnologiaTitulo}</h1>
+  <div class="tecnologias">
     {tx.tecnologias.map((x) => (
-      <div class="servicio">
-        <h3>{x.nombre}</h3>
-        <p class="tenue">{x.texto}</p>
-      </div>
+      <article class="tecnologia">
+        <h2>{x.nombre}</h2>
+        <p>{x.texto}</p>
+      </article>
     ))}
   </div>
 </div>
- 

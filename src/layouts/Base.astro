@@ -4,7 +4,7 @@ import '@fontsource/jost/400.css';
 import '@fontsource/jost/500.css';
 import '../styles/global.css';
 import { locales, url, t } from '../i18n/ui';
- 
+
 const { lang, page } = Astro.props;
 const tx = t[lang];
 const etiquetas = { ca: 'CA', es: 'ES', en: 'EN' };
@@ -16,18 +16,23 @@ const etiquetas = { ca: 'CA', es: 'ES', en: 'EN' };
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{tx.titulos[page]}</title>
     <meta name="description" content={tx.descripcion} />
+    <meta name="theme-color" content="#000000" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     {locales.map((l) => (
       <link rel="alternate" hreflang={l} href={new URL(url(l, page), Astro.site)} />
     ))}
   </head>
   <body>
-    <header>
+    <header class="cabecera">
       <div class="wrap">
-        <a class="marca" href={url(lang, 'home')}>ORIGEN</a>
+        <a class="marca" href={url(lang, 'home')} aria-label="Origen, inicio">
+          <img src="/logo.png" alt="Origen" width="121" height="26" />
+        </a>
         <nav aria-label="Menú">
-          <a href={url(lang, 'equipo')}>{tx.nav.equipo}</a>
+          <a href={url(lang, 'equipo')} aria-current={page === 'equipo' ? 'page' : undefined}>{tx.nav.equipo}</a>
           <a href={url(lang, 'home') + '#servicios'}>{tx.nav.servicios}</a>
-          <a href={url(lang, 'tecnologia')}>{tx.nav.tecnologia}</a>
+          <a href={url(lang, 'tecnologia')} aria-current={page === 'tecnologia' ? 'page' : undefined}>{tx.nav.tecnologia}</a>
           <a href={url(lang, 'home') + '#contacto'}>{tx.nav.contacto}</a>
         </nav>
         <div class="idiomas" role="group" aria-label={tx.idiomas}>
@@ -42,10 +47,10 @@ const etiquetas = { ca: 'CA', es: 'ES', en: 'EN' };
     </main>
     <footer>
       <div class="wrap">
-        <span>© Origen Fisio</span>
+        <img src="/logo-lema.png" alt="Origen, salut i benestar" width="180" height="63" class="logo-pie" />
         <span>{tx.legal}</span>
+        <span>© Origen Fisio</span>
       </div>
     </footer>
   </body>
 </html>
- 

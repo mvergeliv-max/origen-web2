@@ -9,12 +9,14 @@ const tx = t[lang];
   <div class="equipo">
     {equipo.personas.map((p) => (
       <article class="persona">
-        {p.foto
-          ? <img src={p.foto} alt={p.nombre} loading="lazy" />
-          : <div class="sin-foto">{tx.fotoPendiente}</div>}
+        <div class="foto">
+          {p.foto
+            ? <img src={p.foto} alt={p.nombre} loading="lazy" />
+            : <div class="sin-foto">{tx.fotoPendiente}</div>}
+        </div>
         <h2>{p.nombre}</h2>
         <p class="cargo">{p.cargo[lang]}</p>
-        <p>{p.descripcion[lang]}</p>
+        <p class="desc">{p.descripcion[lang]}</p>
       </article>
     ))}
   </div>
