@@ -16,7 +16,7 @@ const tx = t[lang];
         </div>
         <h2>{p.nombre}</h2>
         <p class="cargo">{p.cargo[lang]}</p>
-        <p class="desc">{p.descripcion[lang]}</p>
+        {p.descripcion[lang] && <p class="desc">{p.descripcion[lang]}</p>}
       </article>
     ))}
   </div>
