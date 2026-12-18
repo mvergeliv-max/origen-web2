@@ -145,3 +145,15 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: cent
 .mas-google { display: inline-block; margin-top: 28px; border-bottom: 1px solid var(--gris-oscuro); padding-bottom: 2px; }
 .mas-google:hover { border-bottom-color: var(--negro); }
 @media (prefers-reduced-motion: reduce) { .carrusel .slide { transition: none; } }
+
+.intro-reco { color: var(--gris-texto); font-size: 19px; max-width: 40em; margin-bottom: 20px; }
+.afiliado { font-size: 15px; color: var(--gris-texto); border-left: 2px solid var(--linea-oscura); padding-left: 14px; margin-bottom: 56px; max-width: 46em; }
+.recomendados { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 24px; }
+.producto { border: 1px solid var(--linea-oscura); display: flex; flex-direction: column; }
+.producto img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+.producto .texto { padding: 28px 32px 32px; display: flex; flex-direction: column; flex: 1; }
+.producto h2 { font-size: 26px; font-weight: 300; line-height: 1.2; margin-bottom: 12px; }
+.producto p { color: var(--gris-texto); font-size: 17px; margin-bottom: 24px; }
+.botones-reco { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; }
+.botones-reco .boton { padding: 12px 22px; }
+.aviso-reco { margin-top: 48px; font-size: 14px; color: var(--gris-texto); max-width: 46em; }

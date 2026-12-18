@@ -1,0 +1,127 @@
+{
+  "productos": [
+    {
+      "nombre": "HSN Raw – Creatina monohidrato micronizada",
+      "foto": "/recomendados/creatina.webp",
+      "texto": {
+        "ca": "Creatina monohidrat micronitzada en pols, un suplement habitual entre esportistes. Abans de prendre qualsevol suplement, consulta-ho amb un professional sanitari.",
+        "es": "Creatina monohidrato micronizada en polvo, un suplemento habitual entre deportistas. Antes de tomar cualquier suplemento, consúltalo con un profesional sanitario.",
+        "en": "Micronised creatine monohydrate powder, a common supplement among athletes. Before taking any supplement, check with a healthcare professional."
+      },
+      "enlace": "https://www.amazon.es/dp/B072C4VWZ2?tag=origen260f-21"
+    },
+    {
+      "nombre": "Physiorelax – Crema de masaje",
+      "foto": "/recomendados/crema.webp",
+      "texto": {
+        "ca": "Crema de massatge per a ús amb massatge muscular, pensada per a després de l'esforç o de l'activitat esportiva.",
+        "es": "Crema de masaje para el automasaje muscular, pensada para después del esfuerzo o de la actividad deportiva.",
+        "en": "Massage cream for muscle self-massage, designed for use after exertion or sports activity."
+      },
+      "enlace": "https://www.amazon.es/dp/B00B01HLLY?tag=origen260f-21"
+    },
+    {
+      "nombre": "Mancuernas de 2, 3 y 5 kg",
+      "foto": "/recomendados/mancuernas.webp",
+      "texto": {
+        "ca": "Tres pesos per anar progressant: de 2 kg per a exercicis suaus i de mobilitat a 5 kg per a treball de força amb més càrrega.",
+        "es": "Tres pesos para ir progresando: de 2 kg para ejercicios suaves y de movilidad a 5 kg para trabajo de fuerza con más carga.",
+        "en": "Three weights to progress with: from 2 kg for gentle and mobility exercises to 5 kg for heavier strength work."
+      },
+      "enlaces": [
+        {
+          "etiqueta": "2 kg · Amazon Basics",
+          "enlace": "https://www.amazon.es/dp/B078XXP3RH?tag=origen260f-21"
+        },
+        {
+          "etiqueta": "3 kg · Unycos",
+          "enlace": "https://www.amazon.es/dp/B08NCGV6KN?tag=origen260f-21"
+        },
+        {
+          "etiqueta": "5 kg · Amazon Basics",
+          "enlace": "https://www.amazon.es/dp/B0DMDG9CC3?tag=origen260f-21"
+        }
+      ]
+    },
+    {
+      "nombre": "Jissta – Set de 10 ejercitadores para dedos",
+      "foto": "/recomendados/dedos-set.webp",
+      "texto": {
+        "ca": "Conjunt de 10 accessoris per entrenar la força i la mobilitat dels dits i de la mà. Ideal per variar els exercicis.",
+        "es": "Conjunto de 10 accesorios para entrenar la fuerza y la movilidad de los dedos y la mano. Ideal para variar los ejercicios.",
+        "en": "Set of 10 accessories to train the strength and mobility of the fingers and hand. Handy for varying your exercises."
+      },
+      "enlace": "https://www.amazon.es/dp/B0C3H2NRLD?tag=origen260f-21"
+    },
+    {
+      "nombre": "CORTNEY – Ejercitador para fortalecer los dedos",
+      "foto": "/recomendados/dedos-1.webp",
+      "texto": {
+        "ca": "Exercitador per entrenar la força dels dits i dels músculs extensors de la mà i l'antebraç. Compacte i fàcil de portar.",
+        "es": "Ejercitador para entrenar la fuerza de los dedos y de los músculos extensores de la mano y el antebrazo. Compacto y fácil de llevar.",
+        "en": "Exerciser to train finger strength and the extensor muscles of the hand and forearm. Compact and easy to carry."
+      },
+      "enlace": "https://www.amazon.es/dp/B0B9P24Y35?tag=origen260f-21"
+    },
+    {
+      "nombre": "PROIRON – Esterilla antideslizante para ejercicios",
+      "foto": "/recomendados/esterilla.webp",
+      "texto": {
+        "ca": "Estoreta antilliscant per fer exercicis i estiraments a casa o al gimnàs. Fàcil d'enrotllar i de portar.",
+        "es": "Esterilla antideslizante para hacer ejercicios y estiramientos en casa o en el gimnasio. Fácil de enrollar y de llevar.",
+        "en": "Non-slip mat for exercises and stretching at home or in the gym. Easy to roll up and carry."
+      },
+      "enlace": "https://www.amazon.es/dp/B07BKQRWHT?tag=origen260f-21"
+    },
+    {
+      "nombre": "Unycos – Foam roller multifunción",
+      "foto": "/recomendados/foam-roller.webp",
+      "texto": {
+        "ca": "Corró de goma escuma multifuncional per a l'automassatge i la recuperació muscular després de l'esforç.",
+        "es": "Rodillo de gomaespuma multifuncional para el automasaje y la recuperación muscular después del esfuerzo.",
+        "en": "Multifunctional foam roller for self-massage and muscle recovery after exercise."
+      },
+      "enlace": "https://www.amazon.es/dp/B0BT7Z7S5F?tag=origen260f-21"
+    },
+    {
+      "nombre": "Pack de 2 bombillas de luz roja",
+      "foto": "/recomendados/bombillas.webp",
+      "texto": {
+        "ca": "Pack de 2 bombetes de llum vermella per crear un ambient càlid i tranquil a les hores de descans.",
+        "es": "Pack de 2 bombillas de luz roja para crear un ambiente cálido y tranquilo en las horas de descanso.",
+        "en": "Pack of 2 red light bulbs to create a warm, calm atmosphere during your wind-down hours."
+      },
+      "enlace": "https://www.amazon.es/dp/B0GHFW2D28?tag=origen260f-21"
+    },
+    {
+      "nombre": "AERLANG – Pistola de masaje muscular con calor",
+      "foto": "/recomendados/pistola.webp",
+      "texto": {
+        "ca": "Pistola de massatge muscular amb funció de calor, per a l'automassatge després de l'exercici. Si tens una lesió, consulta-ho abans amb el teu fisioterapeuta.",
+        "es": "Pistola de masaje muscular con función de calor, para el automasaje después del ejercicio. Si tienes una lesión, consúltalo antes con tu fisioterapeuta.",
+        "en": "Muscle massage gun with a heat function, for self-massage after exercise. If you have an injury, check with your physiotherapist first."
+      },
+      "enlace": "https://www.amazon.es/dp/B0F1TH8HGS?tag=origen260f-21"
+    },
+    {
+      "nombre": "EVO HERO – Botas de presoterapia",
+      "foto": "/recomendados/presoterapia.webp",
+      "texto": {
+        "ca": "Botes de compressió d'aire per a massatge de cames amb una unitat de control. Un recurs habitual per a la recuperació després de l'esforç. Si tens alguna patologia, consulta-ho abans amb un professional sanitari.",
+        "es": "Botas de compresión de aire para el masaje de piernas con unidad de control. Un recurso habitual para la recuperación después del esfuerzo. Si tienes alguna patología, consúltalo antes con un profesional sanitario.",
+        "en": "Air-compression leg boots with a control unit for leg massage. A common recovery tool after exertion. If you have a medical condition, check with a healthcare professional first."
+      },
+      "enlace": "https://www.amazon.es/dp/B0FVFSQKY2?tag=origen260f-21"
+    },
+    {
+      "nombre": "Yes4All Deluxe T Bar Row Platform – accesorio Landmine",
+      "foto": "/recomendados/landmine.webp",
+      "texto": {
+        "ca": "Accessori landmine amb gir complet de 360° i fàcil d'instal·lar. Compatible amb barres estàndard d'1\" i olímpiques de 2\". Serveix per fer remades en T i altres exercicis de força.",
+        "es": "Accesorio landmine con giro completo de 360° y fácil de instalar. Compatible con barras estándar de 1\" y olímpicas de 2\". Sirve para hacer remo en T y otros ejercicios de fuerza.",
+        "en": "Landmine attachment with a full 360° rotation and easy to install. Fits standard 1\" and Olympic 2\" bars. Used for T-bar rows and other strength exercises."
+      },
+      "enlace": "https://www.amazon.es/dp/B01LRLCC92?tag=origen260f-21"
+    }
+  ]
+}
