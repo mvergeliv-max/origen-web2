@@ -8,8 +8,11 @@ const tx = t[lang];
   <div class="tecnologias">
     {tx.tecnologias.map((x) => (
       <article class="tecnologia">
-        <h2>{x.nombre}</h2>
-        <p>{x.texto}</p>
+        <img src={x.img} alt={x.nombre} width="800" height="600" loading="lazy" decoding="async" />
+        <div class="texto">
+          <h2>{x.nombre}</h2>
+          <p>{x.texto}</p>
+        </div>
       </article>
     ))}
   </div>

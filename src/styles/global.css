@@ -102,9 +102,11 @@ section h2 { font-size: clamp(30px, 4vw, 44px); font-weight: 300; margin-bottom:
 @media (prefers-reduced-motion: reduce) { .persona .foto img, .persona:hover .foto img { transition: none; transform: none; } }
 
 .tecnologias { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px; }
-.tecnologia { border: 1px solid var(--linea-oscura); padding: 48px 40px 44px; min-height: 240px; transition: border-color 0.25s, background 0.25s; }
+.tecnologia { border: 1px solid var(--linea-oscura); transition: border-color 0.25s, background 0.25s; }
+.tecnologia img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+.tecnologia .texto { padding: 28px 32px 36px; }
 .tecnologia:hover { border-color: #777777; background: var(--gris-panel); }
-.tecnologia h2 { font-size: 30px; font-weight: 300; line-height: 1.15; margin-bottom: 20px; }
+.tecnologia h2 { font-size: 28px; font-weight: 300; line-height: 1.15; margin-bottom: 14px; }
 .tecnologia p { color: var(--gris-texto); font-size: 17px; max-width: 34em; }
 @media (prefers-reduced-motion: reduce) { .tecnologia { transition: none; } }
 
@@ -125,7 +127,7 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: cent
   .cabecera .wrap { gap: 10px 24px; }
   nav { gap: 4px 22px; }
   .pagina { padding-top: 56px; }
-  .tecnologia { padding: 36px 28px; min-height: 0; }
+  .tecnologia .texto { padding: 24px 22px 30px; }
 }
 .datos strong.sub { margin-top: 10px; }
 
