@@ -1,0 +1,16 @@
+---
+import clinica from '../data/clinica.json';
+import { legal } from '../i18n/legal';
+const { lang, doc } = Astro.props;
+const texto = legal(lang, doc, clinica);
+---
+<div class="wrap pagina legal">
+  <h1>{texto.titulo}</h1>
+  <p class="actualizado">{texto.actualizado}</p>
+  {texto.secciones.map((s) => (
+    <section>
+      <h2>{s.h}</h2>
+      {s.p.map((linea) => <p>{linea}</p>)}
+    </section>
+  ))}
+</div>

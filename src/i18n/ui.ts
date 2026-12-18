@@ -1,5 +1,5 @@
 export type Lang = 'ca' | 'es' | 'en';
-export type Page = 'home' | 'tarifas' | 'equipo' | 'tecnologia' | 'aviso' | 'privacidad' | 'cookies';
+export type Page = 'home' | 'tarifas' | 'recomendados' | 'equipo' | 'tecnologia' | 'aviso' | 'privacidad' | 'cookies';
 
 export const locales: Lang[] = ['ca', 'es', 'en'];
 export const defaultLang: Lang = 'ca';
@@ -8,6 +8,7 @@ export const defaultLang: Lang = 'ca';
 export const slugs: Record<Page, Record<Lang, string>> = {
   home: { ca: '', es: 'es', en: 'en' },
   tarifas: { ca: 'tarifes', es: 'es/tarifas', en: 'en/pricing' },
+  recomendados: { ca: 'recomanats', es: 'es/recomendados', en: 'en/recommended' },
   equipo: { ca: 'equip', es: 'es/equipo', en: 'en/team' },
   tecnologia: { ca: 'tecnologia', es: 'es/tecnologia', en: 'en/technology' },
   aviso: { ca: 'avis-legal', es: 'es/aviso-legal', en: 'en/legal-notice' },
@@ -22,8 +23,12 @@ export function url(lang: Lang, page: Page): string {
 
 export const t = {
   ca: {
-    nav: { servicios: 'Serveis', tarifas: 'Tarifes', equipo: 'Equip', tecnologia: 'Tecnologia', visita: 'Primera visita', contacto: 'Contacte' },
-    titulos: { home: 'Origen Fisio', tarifas: 'Tarifes | Origen Fisio', equipo: 'Equip | Origen Fisio', tecnologia: 'Tecnologia | Origen Fisio', aviso: 'Avís legal | Origen Fisio', privacidad: 'Política de privacitat | Origen Fisio', cookies: 'Política de cookies | Origen Fisio' },
+    nav: { recomendados: 'Recomanats', servicios: 'Serveis', tarifas: 'Tarifes', equipo: 'Equip', tecnologia: 'Tecnologia', visita: 'Primera visita', contacto: 'Contacte' },
+    titulos: { recomendados: 'Recomanats | Origen Fisio', home: 'Origen Fisio', tarifas: 'Tarifes | Origen Fisio', equipo: 'Equip | Origen Fisio', tecnologia: 'Tecnologia | Origen Fisio', aviso: 'Avís legal | Origen Fisio', privacidad: 'Política de privacitat | Origen Fisio', cookies: 'Política de cookies | Origen Fisio' },
+    recomendadosTitulo: 'Recomanats',
+    recomendadosIntro: 'Productes que fem servir o recomanem als nostres pacients. Si compres a través dels enllaços, ens pot arribar una petita comissió, sense cap cost addicional per a tu.',
+    verEnAmazon: 'Veure a Amazon',
+    recomendadosAviso: "Aquest apartat conté enllaços d'afiliació. El contingut és informatiu i no substitueix la valoració d'un professional sanitari.",
     descripcion: 'Clínica de fisioteràpia, podologia i nutrició esportiva.',
     heroTitulo: "Tractem l'<strong>origen</strong> del teu dolor, no només el <em>símptoma</em>.",
     heroTexto: "Fisioteràpia personalitzada perquè tornis a moure't sense dolor. Comença amb una valoració completa.",
@@ -70,8 +75,12 @@ export const t = {
     idiomas: 'Idioma',
   },
   es: {
-    nav: { servicios: 'Servicios', tarifas: 'Tarifas', equipo: 'Equipo', tecnologia: 'Tecnología', visita: 'Primera visita', contacto: 'Contacto' },
-    titulos: { home: 'Origen Fisio', tarifas: 'Tarifas | Origen Fisio', equipo: 'Equipo | Origen Fisio', tecnologia: 'Tecnología | Origen Fisio', aviso: 'Aviso legal | Origen Fisio', privacidad: 'Política de privacidad | Origen Fisio', cookies: 'Política de cookies | Origen Fisio' },
+    nav: { recomendados: 'Recomendados', servicios: 'Servicios', tarifas: 'Tarifas', equipo: 'Equipo', tecnologia: 'Tecnología', visita: 'Primera visita', contacto: 'Contacto' },
+    titulos: { recomendados: 'Recomendados | Origen Fisio', home: 'Origen Fisio', tarifas: 'Tarifas | Origen Fisio', equipo: 'Equipo | Origen Fisio', tecnologia: 'Tecnología | Origen Fisio', aviso: 'Aviso legal | Origen Fisio', privacidad: 'Política de privacidad | Origen Fisio', cookies: 'Política de cookies | Origen Fisio' },
+    recomendadosTitulo: 'Recomendados',
+    recomendadosIntro: 'Productos que usamos o recomendamos a nuestros pacientes. Si compras a través de los enlaces, puede llegarnos una pequeña comisión, sin ningún coste adicional para ti.',
+    verEnAmazon: 'Ver en Amazon',
+    recomendadosAviso: 'Este apartado contiene enlaces de afiliación. El contenido es informativo y no sustituye la valoración de un profesional sanitario.',
     descripcion: 'Clínica de fisioterapia, podología y nutrición deportiva.',
     heroTitulo: 'Tratamos el <strong>origen</strong> de tu dolor, no solo el <em>síntoma</em>.',
     heroTexto: 'Fisioterapia personalizada para que vuelvas a moverte sin dolor. Empieza con una valoración completa.',
@@ -118,8 +127,12 @@ export const t = {
     idiomas: 'Idioma',
   },
   en: {
-    nav: { servicios: 'Services', tarifas: 'Pricing', equipo: 'Team', tecnologia: 'Technology', visita: 'First visit', contacto: 'Contact' },
-    titulos: { home: 'Origen Fisio', tarifas: 'Pricing | Origen Fisio', equipo: 'Team | Origen Fisio', tecnologia: 'Technology | Origen Fisio', aviso: 'Legal notice | Origen Fisio', privacidad: 'Privacy policy | Origen Fisio', cookies: 'Cookie policy | Origen Fisio' },
+    nav: { recomendados: 'Recommended', servicios: 'Services', tarifas: 'Pricing', equipo: 'Team', tecnologia: 'Technology', visita: 'First visit', contacto: 'Contact' },
+    titulos: { recomendados: 'Recommended | Origen Fisio', home: 'Origen Fisio', tarifas: 'Pricing | Origen Fisio', equipo: 'Team | Origen Fisio', tecnologia: 'Technology | Origen Fisio', aviso: 'Legal notice | Origen Fisio', privacidad: 'Privacy policy | Origen Fisio', cookies: 'Cookie policy | Origen Fisio' },
+    recomendadosTitulo: 'Recommended',
+    recomendadosIntro: 'Products we use or recommend to our patients. If you buy through the links, we may receive a small commission at no extra cost to you.',
+    verEnAmazon: 'View on Amazon',
+    recomendadosAviso: 'This section contains affiliate links. The content is informative and does not replace the assessment of a healthcare professional.',
     descripcion: 'Physiotherapy, podiatry and sports nutrition clinic.',
     heroTitulo: 'We treat the <strong>origin</strong> of your pain, not just the <em>symptom</em>.',
     heroTexto: 'Personalised physiotherapy to get you moving without pain again. Start with a full assessment.',

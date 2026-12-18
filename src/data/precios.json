@@ -1,0 +1,135 @@
+{
+  "categorias": [
+    {
+      "nombre": {
+        "ca": "Fisioteràpia",
+        "es": "Fisioterapia",
+        "en": "Physiotherapy"
+      },
+      "servicios": [
+        {
+          "nombre": {
+            "ca": "Primera valoració",
+            "es": "Primera valoración",
+            "en": "First assessment"
+          },
+          "precio": "[PRECIO]",
+          "nota": {
+            "ca": "",
+            "es": "",
+            "en": ""
+          }
+        },
+        {
+          "nombre": {
+            "ca": "Sessió de fisioteràpia",
+            "es": "Sesión de fisioterapia",
+            "en": "Physiotherapy session"
+          },
+          "precio": "[PRECIO]",
+          "nota": {
+            "ca": "",
+            "es": "",
+            "en": ""
+          }
+        },
+        {
+          "nombre": {
+            "ca": "Ones de xoc",
+            "es": "Ondas de choque",
+            "en": "Shockwave therapy"
+          },
+          "precio": "[PRECIO]",
+          "nota": {
+            "ca": "",
+            "es": "",
+            "en": ""
+          }
+        }
+      ]
+    },
+    {
+      "nombre": {
+        "ca": "Podologia",
+        "es": "Podología",
+        "en": "Podiatry"
+      },
+      "servicios": [
+        {
+          "nombre": {
+            "ca": "Estudi biomecànic",
+            "es": "Estudio biomecánico",
+            "en": "Biomechanical study"
+          },
+          "precio": "[PRECIO]",
+          "nota": {
+            "ca": "",
+            "es": "",
+            "en": ""
+          }
+        },
+        {
+          "nombre": {
+            "ca": "Plantilles personalitzades",
+            "es": "Plantillas personalizadas",
+            "en": "Custom insoles"
+          },
+          "precio": "[PRECIO]",
+          "nota": {
+            "ca": "",
+            "es": "",
+            "en": ""
+          }
+        },
+        {
+          "nombre": {
+            "ca": "Quiropòdia",
+            "es": "Quiropodia",
+            "en": "Chiropody"
+          },
+          "precio": "[PRECIO]",
+          "nota": {
+            "ca": "",
+            "es": "",
+            "en": ""
+          }
+        }
+      ]
+    },
+    {
+      "nombre": {
+        "ca": "Nutrició esportiva i pèrdua de pes",
+        "es": "Nutrición deportiva y pérdida de peso",
+        "en": "Sports nutrition and weight loss"
+      },
+      "servicios": [
+        {
+          "nombre": {
+            "ca": "Primera consulta",
+            "es": "Primera consulta",
+            "en": "First consultation"
+          },
+          "precio": "[PRECIO]",
+          "nota": {
+            "ca": "",
+            "es": "",
+            "en": ""
+          }
+        },
+        {
+          "nombre": {
+            "ca": "Consulta de seguiment",
+            "es": "Consulta de seguimiento",
+            "en": "Follow-up consultation"
+          },
+          "precio": "[PRECIO]",
+          "nota": {
+            "ca": "",
+            "es": "",
+            "en": ""
+          }
+        }
+      ]
+    }
+  ]
+}
