@@ -1,0 +1,19 @@
+{
+  "nombreComercial": "Origen Fisio",
+  "titular": "Marc Vergeli",
+  "nif": "[NIF O CIF]",
+  "direccion": "Rambla Joan Bordas, 32",
+  "codigoPostal": "[CÓDIGO POSTAL]",
+  "ciudad": "[CIUDAD]",
+  "telefono": "671.12.86.66",
+  "whatsapp": "34671128666",
+  "email": "hola@origenfisio.com",
+  "horario": {
+    "ca": "Cita prèvia",
+    "es": "Cita previa",
+    "en": "By appointment"
+  },
+  "mapsUrl": "https://maps.app.goo.gl/RR87t9wjDLCGBbGY7",
+  "instagram": "origen.fisio",
+  "colegio": "[COLEGIO PROFESIONAL Y Nº DE COLEGIADO]"
+}

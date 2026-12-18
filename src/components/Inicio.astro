@@ -1,14 +1,18 @@
 ---
-import { t, url } from '../i18n/ui';
+import { t } from '../i18n/ui';
+import c from '../data/clinica.json';
 const { lang } = Astro.props;
 const tx = t[lang];
+const wa = c.whatsapp ? `https://wa.me/${c.whatsapp}` : '#contacto';
+const tel = c.telefono.includes('[') ? null : `tel:${c.telefono.replace(/[^\d+]/g, '')}`;
+const direccion = [c.direccion, [c.codigoPostal, c.ciudad].filter((x) => !x.includes('[')).join(' ')].filter(Boolean).join(', ');
 ---
 <div class="wrap hero">
   <h1>{tx.heroTitulo}</h1>
   <p>{tx.heroTexto}</p>
   <div class="botones">
     <a class="boton lleno" href="#contacto">{tx.pedirCita}</a>
-    <a class="boton" href="https://wa.me/34000000000">{tx.whatsapp}</a>
+    <a class="boton" href={wa}>{tx.whatsapp}</a>
   </div>
 </div>
 
@@ -26,7 +30,6 @@ const tx = t[lang];
         </article>
       ))}
     </div>
-    <p class="enlace"><a href={url(lang, 'tarifas')}>{tx.verTarifas}</a></p>
   </div>
 </section>
 
@@ -55,9 +58,23 @@ const tx = t[lang];
   <div class="wrap">
     <h2>{tx.contactoTitulo}</h2>
     <div class="datos">
-      <div><strong>{tx.telefono}</strong>[TU TELÉFONO]</div>
-      <div><strong>{tx.direccion}</strong>[TU DIRECCIÓN]</div>
-      <div><strong>{tx.horario}</strong>[TU HORARIO]</div>
+      <div>
+        <strong>{tx.telefono}</strong>
+        {tel ? <a href={tel}>{c.telefono}</a> : c.telefono}
+      </div>
+      <div>
+        <strong>{tx.direccion}</strong>
+        {direccion}
+        {c.mapsUrl && <a class="mas" href={c.mapsUrl} target="_blank" rel="noopener">{tx.verMapa}</a>}
+      </div>
+      <div>
+        <strong>{tx.horario}</strong>
+        <span class="horario">{c.horario[lang]}</span>
+      </div>
+      <div>
+        <strong>{tx.email}</strong>
+        <a href={`mailto:${c.email}`}>{c.email}</a>
+      </div>
     </div>
   </div>
 </section>
