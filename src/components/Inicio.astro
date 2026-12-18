@@ -11,7 +11,7 @@ const direccion = [c.direccion, [c.codigoPostal, c.ciudad].filter((x) => !x.incl
   <h1>{tx.heroTitulo}</h1>
   <p>{tx.heroTexto}</p>
   <div class="botones">
-    <a class="boton lleno" href="#contacto">{tx.pedirCita}</a>
+    <a class="boton lleno" href={c.citaUrl || '#contacto'} target={c.citaUrl ? '_blank' : undefined} rel={c.citaUrl ? 'noopener' : undefined}>{tx.pedirCita}</a>
     <a class="boton" href={wa}>{tx.whatsapp}</a>
   </div>
 </div>
