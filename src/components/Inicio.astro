@@ -61,6 +61,8 @@ const direccion = [c.direccion, [c.codigoPostal, c.ciudad].filter((x) => !x.incl
       <div>
         <strong>{tx.telefono}</strong>
         {tel ? <a href={tel}>{c.telefono}</a> : c.telefono}
+        <strong class="sub">{tx.email}</strong>
+        <a href={`mailto:${c.email}`}>{c.email}</a>
       </div>
       <div>
         <strong>{tx.direccion}</strong>
@@ -70,10 +72,6 @@ const direccion = [c.direccion, [c.codigoPostal, c.ciudad].filter((x) => !x.incl
       <div>
         <strong>{tx.horario}</strong>
         <span class="horario">{c.horario[lang]}</span>
-      </div>
-      <div>
-        <strong>{tx.email}</strong>
-        <a href={`mailto:${c.email}`}>{c.email}</a>
       </div>
     </div>
   </div>

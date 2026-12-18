@@ -2,6 +2,9 @@
 import '@fontsource/jost/300.css';
 import '@fontsource/jost/400.css';
 import '@fontsource/jost/500.css';
+import '@fontsource/bellota-text/300.css';
+import '@fontsource/bellota-text/400.css';
+import '@fontsource/bellota-text/700.css';
 import '../styles/global.css';
 import { locales, url, t } from '../i18n/ui';
 
@@ -48,7 +51,11 @@ const etiquetas = { ca: 'CA', es: 'ES', en: 'EN' };
     <footer>
       <div class="wrap">
         <img src="/logo-lema.png" alt="Origen, salut i benestar" width="180" height="63" class="logo-pie" />
-        <span>{tx.legal}</span>
+        <nav class="legales" aria-label="Legal">
+          <a href={url(lang, 'aviso')}>{tx.pie.aviso}</a>
+          <a href={url(lang, 'privacidad')}>{tx.pie.privacidad}</a>
+          <a href={url(lang, 'cookies')}>{tx.pie.cookies}</a>
+        </nav>
         <span>© Origen Fisio</span>
       </div>
     </footer>
