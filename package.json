@@ -10,7 +10,6 @@
     "deploy": "astro build && wrangler deploy"
   },
   "dependencies": {
-    "@fontsource/bellota-text": "latest",
     "@fontsource/jost": "latest",
     "astro": "latest"
   },
