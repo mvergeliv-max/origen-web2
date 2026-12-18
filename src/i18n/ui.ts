@@ -1,5 +1,5 @@
 export type Lang = 'ca' | 'es' | 'en';
-export type Page = 'home' | 'tarifas' | 'equipo' | 'tecnologia';
+export type Page = 'home' | 'tarifas' | 'equipo' | 'tecnologia' | 'aviso' | 'privacidad' | 'cookies';
 
 export const locales: Lang[] = ['ca', 'es', 'en'];
 export const defaultLang: Lang = 'ca';
@@ -10,6 +10,9 @@ export const slugs: Record<Page, Record<Lang, string>> = {
   tarifas: { ca: 'tarifes', es: 'es/tarifas', en: 'en/pricing' },
   equipo: { ca: 'equip', es: 'es/equipo', en: 'en/team' },
   tecnologia: { ca: 'tecnologia', es: 'es/tecnologia', en: 'en/technology' },
+  aviso: { ca: 'avis-legal', es: 'es/aviso-legal', en: 'en/legal-notice' },
+  privacidad: { ca: 'privacitat', es: 'es/privacidad', en: 'en/privacy' },
+  cookies: { ca: 'cookies', es: 'es/cookies', en: 'en/cookies' },
 };
 
 export function url(lang: Lang, page: Page): string {
@@ -20,7 +23,7 @@ export function url(lang: Lang, page: Page): string {
 export const t = {
   ca: {
     nav: { servicios: 'Serveis', tarifas: 'Tarifes', equipo: 'Equip', tecnologia: 'Tecnologia', visita: 'Primera visita', contacto: 'Contacte' },
-    titulos: { home: 'Origen Fisio', tarifas: 'Tarifes | Origen Fisio', equipo: 'Equip | Origen Fisio', tecnologia: 'Tecnologia | Origen Fisio' },
+    titulos: { home: 'Origen Fisio', tarifas: 'Tarifes | Origen Fisio', equipo: 'Equip | Origen Fisio', tecnologia: 'Tecnologia | Origen Fisio', aviso: 'Avís legal | Origen Fisio', privacidad: 'Política de privacitat | Origen Fisio', cookies: 'Política de cookies | Origen Fisio' },
     descripcion: 'Clínica de fisioteràpia, podologia i nutrició esportiva.',
     heroTitulo: "Tractem l'origen del teu dolor, no només el símptoma.",
     heroTexto: "Fisioteràpia personalitzada perquè tornis a moure't sense dolor. Comença amb una valoració completa.",
@@ -39,8 +42,9 @@ export const t = {
       { nombre: 'Pla a mida', texto: "T'expliquem el diagnòstic i dissenyem un tractament adaptat al teu dia a dia." },
       { nombre: 'Seguiment', texto: "Revisem la teva evolució i ajustem el pla fins que assoleixis el teu objectiu." },
     ],
-    opinion: "[Aquí hi anirà l'opinió real d'un pacient.]",
-    opinionNombre: '[Nom del pacient]',
+    opinionesTitulo: 'Opinions dels pacients',
+    verGoogle: 'Veure totes les ressenyes a Google',
+    estrellas: 'Valoració de 5 sobre 5',
     contactoTitulo: 'Demana cita',
     telefono: 'Telèfon i WhatsApp',
     direccion: 'Adreça',
@@ -55,12 +59,15 @@ export const t = {
       { nombre: 'Magnetoteràpia inductiva', texto: '[Descriu aquí com la utilitzeu a la clínica.]' },
     ],
     fotoPendiente: 'Foto',
-    legal: 'Avís legal, privacitat i cookies (pendent d’afegir)',
+    pie: { aviso: 'Avís legal', privacidad: 'Privacitat', cookies: 'Cookies' },
+    email: 'Correu electrònic',
+    verMapa: 'Com arribar-hi',
+    llamar: 'Truca’ns',
     idiomas: 'Idioma',
   },
   es: {
     nav: { servicios: 'Servicios', tarifas: 'Tarifas', equipo: 'Equipo', tecnologia: 'Tecnología', visita: 'Primera visita', contacto: 'Contacto' },
-    titulos: { home: 'Origen Fisio', tarifas: 'Tarifas | Origen Fisio', equipo: 'Equipo | Origen Fisio', tecnologia: 'Tecnología | Origen Fisio' },
+    titulos: { home: 'Origen Fisio', tarifas: 'Tarifas | Origen Fisio', equipo: 'Equipo | Origen Fisio', tecnologia: 'Tecnología | Origen Fisio', aviso: 'Aviso legal | Origen Fisio', privacidad: 'Política de privacidad | Origen Fisio', cookies: 'Política de cookies | Origen Fisio' },
     descripcion: 'Clínica de fisioterapia, podología y nutrición deportiva.',
     heroTitulo: 'Tratamos el origen de tu dolor, no solo el síntoma.',
     heroTexto: 'Fisioterapia personalizada para que vuelvas a moverte sin dolor. Empieza con una valoración completa.',
@@ -79,8 +86,9 @@ export const t = {
       { nombre: 'Plan a tu medida', texto: 'Te explicamos el diagnóstico y diseñamos un tratamiento adaptado a tu día a día.' },
       { nombre: 'Seguimiento', texto: 'Revisamos tu evolución y ajustamos el plan hasta que alcances tu objetivo.' },
     ],
-    opinion: '[Aquí irá la opinión real de un paciente.]',
-    opinionNombre: '[Nombre del paciente]',
+    opinionesTitulo: 'Opiniones de pacientes',
+    verGoogle: 'Ver todas las reseñas en Google',
+    estrellas: 'Valoración de 5 sobre 5',
     contactoTitulo: 'Pide tu cita',
     telefono: 'Teléfono y WhatsApp',
     direccion: 'Dirección',
@@ -95,12 +103,15 @@ export const t = {
       { nombre: 'Magnetoterapia inductiva', texto: '[Describe aquí cómo la usáis en la clínica.]' },
     ],
     fotoPendiente: 'Foto',
-    legal: 'Aviso legal, privacidad y cookies (pendiente de añadir)',
+    pie: { aviso: 'Aviso legal', privacidad: 'Privacidad', cookies: 'Cookies' },
+    email: 'Correo electrónico',
+    verMapa: 'Cómo llegar',
+    llamar: 'Llámanos',
     idiomas: 'Idioma',
   },
   en: {
     nav: { servicios: 'Services', tarifas: 'Pricing', equipo: 'Team', tecnologia: 'Technology', visita: 'First visit', contacto: 'Contact' },
-    titulos: { home: 'Origen Fisio', tarifas: 'Pricing | Origen Fisio', equipo: 'Team | Origen Fisio', tecnologia: 'Technology | Origen Fisio' },
+    titulos: { home: 'Origen Fisio', tarifas: 'Pricing | Origen Fisio', equipo: 'Team | Origen Fisio', tecnologia: 'Technology | Origen Fisio', aviso: 'Legal notice | Origen Fisio', privacidad: 'Privacy policy | Origen Fisio', cookies: 'Cookie policy | Origen Fisio' },
     descripcion: 'Physiotherapy, podiatry and sports nutrition clinic.',
     heroTitulo: 'We treat the origin of your pain, not just the symptom.',
     heroTexto: 'Personalised physiotherapy to get you moving without pain again. Start with a full assessment.',
@@ -119,8 +130,9 @@ export const t = {
       { nombre: 'A plan made for you', texto: 'We explain the diagnosis and design a treatment that fits your daily life.' },
       { nombre: 'Follow-up', texto: 'We review your progress and adjust the plan until you reach your goal.' },
     ],
-    opinion: '[A real patient review will go here.]',
-    opinionNombre: '[Patient name]',
+    opinionesTitulo: 'Patient reviews',
+    verGoogle: 'See all reviews on Google',
+    estrellas: 'Rated 5 out of 5',
     contactoTitulo: 'Book your appointment',
     telefono: 'Phone and WhatsApp',
     direccion: 'Address',
@@ -135,7 +147,10 @@ export const t = {
       { nombre: 'Inductive magnetotherapy', texto: '[Describe here how you use it at the clinic.]' },
     ],
     fotoPendiente: 'Photo',
-    legal: 'Legal notice, privacy and cookies (to be added)',
+    pie: { aviso: 'Legal notice', privacidad: 'Privacy', cookies: 'Cookies' },
+    email: 'Email',
+    verMapa: 'Get directions',
+    llamar: 'Call us',
     idiomas: 'Language',
   },
 };

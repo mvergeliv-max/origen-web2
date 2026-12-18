@@ -126,3 +126,18 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: cent
   .tecnologia { padding: 36px 28px; min-height: 0; }
 }
 .datos strong.sub { margin-top: 10px; }
+
+.opinion h2 { margin-bottom: 40px; }
+.carrusel .slides { display: grid; }
+.carrusel .slide { grid-area: 1 / 1; margin: 0; opacity: 0; visibility: hidden; transition: opacity 0.6s ease, visibility 0.6s; }
+.carrusel .slide.activa { opacity: 1; visibility: visible; }
+.carrusel .estrellas { color: var(--negro); letter-spacing: 0.2em; font-size: 22px; margin-bottom: 20px; }
+.carrusel blockquote { margin: 0; font-size: clamp(20px, 2.6vw, 28px); font-weight: 300; line-height: 1.45; }
+.carrusel figcaption { margin-top: 24px; font-size: 17px; color: var(--gris-oscuro); }
+.puntos { display: flex; justify-content: center; gap: 4px; margin-top: 28px; }
+.punto { width: 28px; height: 28px; background: none; border: 0; padding: 0; cursor: pointer; position: relative; }
+.punto::after { content: ''; position: absolute; left: 9px; top: 9px; width: 10px; height: 10px; border-radius: 50%; border: 1px solid var(--negro); }
+.punto.activa::after { background: var(--negro); }
+.mas-google { display: inline-block; margin-top: 28px; border-bottom: 1px solid var(--gris-oscuro); padding-bottom: 2px; }
+.mas-google:hover { border-bottom-color: var(--negro); }
+@media (prefers-reduced-motion: reduce) { .carrusel .slide { transition: none; } }

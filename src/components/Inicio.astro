@@ -1,4 +1,5 @@
 ---
+import resenas from '../data/resenas.json';
 import { t } from '../i18n/ui';
 import c from '../data/clinica.json';
 const { lang } = Astro.props;
@@ -47,12 +48,32 @@ const direccion = [c.direccion, [c.codigoPostal, c.ciudad].filter((x) => !x.incl
   </div>
 </section>
 
+{resenas.resenas.length > 0 && (
 <section class="claro">
   <div class="wrap opinion">
-    <p>{tx.opinion}</p>
-    <p class="tenue">{tx.opinionNombre}</p>
+    <h2>{tx.opinionesTitulo}</h2>
+    <div class="carrusel" role="region" aria-roledescription="carousel" aria-label={tx.opinionesTitulo}>
+      <div class="slides">
+        {resenas.resenas.map((r, i) => (
+          <figure class={i === 0 ? 'slide activa' : 'slide'}>
+            <div class="estrellas" role="img" aria-label={tx.estrellas}>★★★★★</div>
+            <blockquote>{r.texto}</blockquote>
+            <figcaption>{r.nombre}</figcaption>
+          </figure>
+        ))}
+      </div>
+      {resenas.resenas.length > 1 && (
+        <div class="puntos">
+          {resenas.resenas.map((r, i) => (
+            <button type="button" class={i === 0 ? 'punto activa' : 'punto'} aria-label={`${i + 1} / ${resenas.resenas.length}`}></button>
+          ))}
+        </div>
+      )}
+    </div>
+    {resenas.enlaceGoogle && <a class="mas-google" href={resenas.enlaceGoogle} target="_blank" rel="noopener">{tx.verGoogle}</a>}
   </div>
 </section>
+)}
 
 <section id="contacto">
   <div class="wrap">
@@ -76,3 +97,25 @@ const direccion = [c.direccion, [c.codigoPostal, c.ciudad].filter((x) => !x.incl
     </div>
   </div>
 </section>
+
+<script>
+  const car = document.querySelector('.carrusel');
+  if (car) {
+    const slides = Array.from(car.querySelectorAll('.slide'));
+    const puntos = Array.from(car.querySelectorAll('.punto'));
+    let i = 0, pausa = false, timer;
+    const ir = (n) => {
+      slides[i].classList.remove('activa'); puntos[i]?.classList.remove('activa');
+      i = (n + slides.length) % slides.length;
+      slides[i].classList.add('activa'); puntos[i]?.classList.add('activa');
+    };
+    const reducido = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const arrancar = () => { clearInterval(timer); if (slides.length > 1 && !reducido) timer = setInterval(() => { if (!pausa) ir(i + 1); }, 7000); };
+    car.addEventListener('mouseenter', () => (pausa = true));
+    car.addEventListener('mouseleave', () => (pausa = false));
+    car.addEventListener('focusin', () => (pausa = true));
+    car.addEventListener('focusout', () => (pausa = false));
+    puntos.forEach((p, n) => p.addEventListener('click', () => { ir(n); arrancar(); }));
+    arrancar();
+  }
+</script>
